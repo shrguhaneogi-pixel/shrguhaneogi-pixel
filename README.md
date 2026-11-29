@@ -142,6 +142,6 @@ hobbies: ["Gaming", "Cinema", "Reading", "Art", "Comedy"]
 
   <!-- https://github.com/ashutosh00710/github-readme-activity-graph -->
 
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="ShrGN's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=shrguhaneogi-pixel&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" style="display:block; width:100%; max-width:1000px; height:auto; margin:0 auto;"/></a>
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="ShrGN's Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shrguhaneogi-pixel&theme=chartreuse-dark&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" style="display:block; width:100%; max-width:1000px; height:auto; margin:0 auto;"/></a>
 
 </div>
