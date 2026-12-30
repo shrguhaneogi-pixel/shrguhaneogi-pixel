@@ -33,8 +33,8 @@
 <img src="https://komarev.com/ghpvc/?username=shrguhaneogi-pixel" alt="Profile Views" />
 
 <div align="center">
-  <a href="https://github-stats-extended.vercel.app/api??cardType=level&theme=chartreuse-dark&fontFamily=&preferLogin=false"><img alt="shrguhaneogi-pixel's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=shrguhaneogi-pixel&theme=chartreuse-dark&fontFamily=&preferLogin=false" width="64%" /></a>
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=shrguhaneogi-pixel&layout=compact&langs_count=12&theme=highcontrast"><img alt="shrguhaneogi-pixel's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=shrguhaneogi-pixel&layout=compact&langs_count=12&theme=highcontrast" width="35%" /></a>
+  <a href="https://github-stats-extended.vercel.app/api?username=shrguhaneogi-pixel&show_icons=true&include_all_commits=true&theme=chartreuse-dark"><img alt="shrguhaneogi-pixel's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=shrguhaneogi-pixel&show_icons=true&include_all_commits=true&theme=chartreuse-dark" width="65%" /></a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=shrguhaneogi-pixel&layout=compact&langs_count=12&theme=highcontrast"><img alt="shrguhaneogi-pixel's Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=shrguhaneogi-pixel&layout=compact&langs_count=12&theme=highcontrast" width="34%" /></a>
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=shrguhaneogi-pixel&theme=chartreuse-dark" alt="GitHub Streak" width="49%"/></a>
   <a href="https://github-readme-stats.hackclub.dev/api/wakatime?username=30106"><img alt="shrguhaneogi-pixel's GitHub Stats" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=30106&api_domain=hackatime.hackclub.com&theme=highcontrast&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" width="50%"/></a>
 </div>
